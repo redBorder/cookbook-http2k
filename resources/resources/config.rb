@@ -1,7 +1,7 @@
 # Cookbook:: http2k
 # Resource:: config
 
-actions :add, :remove, :register, :deregister
+actions :add, :remove
 default_action :add
 
 attribute :domain, kind_of: String, default: 'redborder.cluster'
