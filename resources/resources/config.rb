@@ -13,6 +13,7 @@ attribute :port, kind_of: Integer, default: 7980
 attribute :kafka_hosts, kind_of: Array, default: ['127.0.0.1']
 attribute :proxy_nodes, kind_of: Object
 attribute :ips_nodes, kind_of: Object
+attribute :ipsv2_nodes, kind_of: Object
 attribute :ipsg_nodes, kind_of: Object
 attribute :ipscp_nodes, kind_of: Object
 attribute :intrusion_nodes, kind_of: Object
