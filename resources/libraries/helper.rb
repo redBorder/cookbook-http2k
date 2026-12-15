@@ -1,5 +1,12 @@
 module Http2k
   module Helper
+    # Every manager runs nginx in front of all the http2k nodes, so any of them can be the proxy
+    def trusted_proxies
+      managers = (node['redborder']['cluster_info'] || {}).values
+      ips = managers.flat_map { |m| [m['ip'], m['ipaddress_sync']] }
+      (['127.0.0.1'] + ips.compact.reject(&:empty?).sort).uniq
+    end
+
     # Builds the x2kafka config that replaces the n2kafka rb_http2k config.
     # The sensors_uuids enrichment becomes an enrichment_map keyed by sensor_uuid.
     def x2kafka_config(port, kafka_hosts, proxy_nodes, ips_nodes_list, locations_list)
@@ -50,6 +57,10 @@ module Http2k
             'mode' => 'json',
             # bodies are whole kafka2x batches, x2kafka defaults to 64KB
             'max_msg_size' => 16 * 1024 * 1024,
+            'reject_unknown_sensors' => true,
+            'allowed_topics' => node['http2k']['allowed_topics'].to_a,
+            'reject_log_only' => node['http2k']['reject_log_only'],
+            'trusted_proxies' => trusted_proxies,
             'enrichment_key' => 'sensor_uuid',
             'enrichment_map' => enrichment_map,
           },
