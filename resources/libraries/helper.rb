@@ -14,6 +14,8 @@ module Http2k
 
       ips_nodes_list.compact.each do |ips_nodes|
         ips_nodes.each do |ips, p|
+          next if p['sensor_uuid'].nil?
+
           locations = p['locations'] || {}
           enrichment = {
             'index_partitions' => [1, p['index_partitions'].nil? ? 5 : p['index_partitions'].to_i].max,
@@ -27,6 +29,8 @@ module Http2k
       end
 
       (proxy_nodes || {}).each do |_proxy, p|
+        next if p['sensor_uuid'].nil?
+
         locations = p['locations'] || {}
         enrichment = {
           'index_partitions' => [1, p['index_partitions'].nil? ? 5 : p['index_partitions'].to_i].max,
