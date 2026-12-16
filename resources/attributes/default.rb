@@ -7,4 +7,4 @@ default['http2k']['allowed_topics'] = %w(rb_event rb_flow rb_loc rb_monitor rb_n
                                          rb_scanner rb_state rb_trap rb_vault sflow)
 
 # true: unknown sensors and topics are only logged and counted. false: they get a 403
-default['http2k']['reject_log_only'] = true
+default['http2k']['reject_log_only'] = false
