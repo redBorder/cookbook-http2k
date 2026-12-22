@@ -1,6 +1,11 @@
 cookbook-http2k CHANGELOG
 ===============
 
+## 1.7.0
+
+  - Juan Soto
+    - [a89c4bc] Improvement #27278: http2k rejects unknown sensor UUIDs and unauthorized topics (#38)
+
 ## 1.6.0
 
   - Juan Soto
