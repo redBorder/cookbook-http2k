@@ -1,5 +1,4 @@
 # default attributes
-default['http2k']['registered'] = false
 
 # Topics the sensors can write to. It must have every topic sent by k2http (cookbook-k2http):
 # it retries a rejected batch forever, so a missing topic blocks the whole proxy.
