@@ -1,6 +1,15 @@
 cookbook-http2k CHANGELOG
 ===============
 
+## 2.0.0
+
+  - Miguel Negrón
+    - [bbc3255] Merge pull request #37 from redBorder/improvement/#27292_remove_consul
+  - manegron
+    - [bbc3255] Merge pull request #37 from redBorder/improvement/#27292_remove_consul
+    - [d8e19e1] Merge branch 'development' into improvement/#27292_remove_consul
+    - [a7037a6] Remove consul dependencies
+
 ## 1.7.0
 
   - Juan Soto
