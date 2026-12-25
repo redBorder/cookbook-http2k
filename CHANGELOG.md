@@ -1,6 +1,14 @@
 cookbook-http2k CHANGELOG
 ===============
 
+## 2.0.1
+
+  - Miguel Negrón
+    - [c4d752e] Merge pull request #40 from redBorder/improvement/restart_on_failure
+  - manegron
+    - [c4d752e] Merge pull request #40 from redBorder/improvement/restart_on_failure
+    - [71992f7] Restart http2k when it dies
+
 ## 2.0.0
 
   - Miguel Negrón
