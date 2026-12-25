@@ -9,6 +9,7 @@ module Http2k
 
     # Builds the x2kafka config that replaces the n2kafka rb_http2k config.
     # The sensors_uuids enrichment becomes an enrichment_map keyed by sensor_uuid.
+    # ips_nodes_list has every kind of sensor that posts directly (ips, intrusion, gateway).
     def x2kafka_config(port, kafka_hosts, proxy_nodes, ips_nodes_list, locations_list)
       enrichment_map = {}
 

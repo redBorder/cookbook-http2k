@@ -1,6 +1,14 @@
 cookbook-http2k CHANGELOG
 ===============
 
+## 2.1.0
+
+  - Miguel Negrón
+    - [cd061e5] Merge pull request #41 from redBorder/feature/mail_gateway
+  - manegron
+    - [cd061e5] Merge pull request #41 from redBorder/feature/mail_gateway
+    - [513b82d] Accept the rb_mail events of the mail gateways
+
 ## 2.0.1
 
   - Miguel Negrón
