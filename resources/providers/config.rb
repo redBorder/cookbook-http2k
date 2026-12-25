@@ -17,6 +17,7 @@ action :add do
     ipscp_nodes = new_resource.ipscp_nodes
     intrusion_nodes = new_resource.intrusion_nodes
     intrusioncp_nodes = new_resource.intrusioncp_nodes
+    gateway_nodes = new_resource.gateway_nodes
     locations_list = new_resource.locations_list
 
     # install package
@@ -56,7 +57,8 @@ action :add do
       group group
       mode '0644'
       variables(config: x2kafka_config(port, kafka_hosts, proxy_nodes,
-                                       [ips_nodes, ipsv2_nodes, ipsg_nodes, ipscp_nodes, intrusion_nodes, intrusioncp_nodes],
+                                       [ips_nodes, ipsv2_nodes, ipsg_nodes, ipscp_nodes, intrusion_nodes, intrusioncp_nodes,
+                                        gateway_nodes],
                                        locations_list))
       notifies :restart, 'service[http2k]', :delayed
     end
