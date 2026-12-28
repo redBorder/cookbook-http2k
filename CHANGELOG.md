@@ -1,6 +1,13 @@
 cookbook-http2k CHANGELOG
 ===============
 
+## 2.1.1
+
+  - Miguel Negrón
+    - [247fcaa] Merge pull request #42 from redBorder/feature/sbom
+  - manegron
+    - [247fcaa] Generate the SBOM and the vulnerability report of each release
+
 ## 2.1.0
 
   - Miguel Negrón
