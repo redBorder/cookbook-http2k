@@ -1,6 +1,13 @@
 cookbook-http2k CHANGELOG
 ===============
 
+## 2.1.4
+
+  - Miguel Negrón
+    - [1e05c74] Merge pull request #48 from redBorder/improvement/#28026_cookbook_sbom_deps
+  - manegron
+    - [20f7f1f] Add the cookbook dependencies and the installed packages to the SBOM
+
 ## 2.1.3
 
   - Miguel Negrón
