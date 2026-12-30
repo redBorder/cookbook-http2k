@@ -1,6 +1,13 @@
 cookbook-http2k CHANGELOG
 ===============
 
+## 2.1.3
+
+  - Miguel Negrón
+    - [516b104] Merge pull request #47 from redBorder/improvement/#28023_actions_node24
+  - manegron
+    - [baa5173] Update the pinned actions to their Node 24 versions
+
 ## 2.1.2
 
   - Miguel Negrón
